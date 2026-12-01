@@ -60,7 +60,7 @@ My current technical direction is:
 
 ## Projects & Research
 
-### 1. EEG-Based Epileptic Seizure Prediction — Major Project
+### 1. [EEG-Based Epileptic Seizure Prediction — Major Project](https://github.com/PranjalBangera/Major-Project-27)
 **Research and implementation in progress**
 
 Exploring a fusion-based Binary Neural Network (BNN) and CNN approach for EEG-based epileptic seizure prediction, with a focus on computational efficiency and FPGA deployment.
@@ -72,16 +72,19 @@ Exploring a fusion-based Binary Neural Network (BNN) and CNN approach for EEG-ba
 
 *Reported performance targets are goals under investigation, not verified results.*
 
-### 2. Vihara-Band — Wearable Technology
+### 2. [Vihara-Band — Wearable Technology](https://github.com/PranjalBangera/Vihara-Band)
 A wearable-tech project exploring embedded hardware and intelligent sensing, with work involving microcontroller-based development, TinyML, Bluetooth Low Energy (BLE) and PCB design.
 
 ### 3. FreeRTOS Scheduler Trace & Visualization
 A real-time systems project focused on scheduler tracing and visualization using FreeRTOS on an STM32 platform.
 
-### 4. Embedded & Electronics Experiments
+### 4. [C Programming Placement Training](https://github.com/PranjalBangera/C-Programming-Placement-Training)
+A topic-organized collection of C programming exercises covering fundamentals, control flow, functions, arrays, strings, pointers, structures, dynamic memory and error handling.
+
+### 5. Embedded & Electronics Experiments
 Hands-on work and learning around microcontrollers, sensor interfacing, PCB design, communication, and hardware–software integration.
 
-> Project repositories and detailed documentation will be linked here as they are published.
+> Additional project documentation will be linked here as it is published.
 
 ## Current Focus
 
