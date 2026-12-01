@@ -5,6 +5,8 @@
 
 <div align="center">
 
+<img src="assets/profile-banner.svg" alt="Pranjal Bangera — Electronics and Communication Engineer" width="100%" />
+
 # Hi, I'm Pranjal Bangera 👋
 
 ### Electronics & Communication Engineering | Embedded Systems | Edge AI | FPGA
