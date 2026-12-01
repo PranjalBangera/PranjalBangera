@@ -1,45 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500">
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050b10"/><stop offset=".55" stop-color="#07131b"/><stop offset="1" stop-color="#020609"/></linearGradient>
- <linearGradient id="lime"><stop stop-color="#a3ff12"/><stop offset="1" stop-color="#d7ff55"/></linearGradient>
- <linearGradient id="cyan"><stop stop-color="#00d5ff"/><stop offset="1" stop-color="#1687ff"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080c10"/><stop offset=".55" stop-color="#111820"/><stop offset="1" stop-color="#070b0f"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#b7f34a"/><stop offset="1" stop-color="#8bd52a"/></linearGradient>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#26313a" stroke-width="1" opacity=".42"/></pattern>
+ <filter id="soft"><feGaussianBlur stdDeviation="8"/></filter>
 </defs>
-<rect width="1600" height="520" fill="url(#bg)"/>
-<g fill="none" stroke="#123440" stroke-width="2" opacity=".8">
- <path d="M0 70H180L220 110H340L390 60H530M0 110H110L150 150H290L330 190H430M0 400H180L230 350H360L410 390H520"/>
- <path d="M1600 75H1440L1400 115H1290L1240 65H1120M1600 130H1490L1450 170H1320L1280 210H1170M1600 410H1440L1390 360H1270L1220 400H1100"/>
+<rect width="1600" height="500" fill="url(#bg)"/><rect width="1600" height="500" fill="url(#grid)" opacity=".42"/>
+<path d="M0 0H530L455 75H0Z" fill="#0d141a"/><path d="M1600 500H1110L1190 420H1600Z" fill="#0d141a"/>
+<path d="M0 385H250L300 335H430M1600 112H1400L1350 162H1240" fill="none" stroke="#34424c" stroke-width="2"/>
+<path d="M0 408H240L290 358H420M1600 90H1415L1365 140H1250" fill="none" stroke="#a8e63e" stroke-width="2" opacity=".8"/>
+<g fill="#a8e63e"><circle cx="240" cy="408" r="4"/><circle cx="1415" cy="90" r="4"/><circle cx="420" cy="358" r="3"/><circle cx="1250" cy="140" r="3"/></g>
+<!-- PCB motif -->
+<g transform="translate(95 150)">
+ <rect x="0" y="0" width="250" height="190" rx="16" fill="#101a21" stroke="#53636c" stroke-width="2"/>
+ <rect x="52" y="40" width="146" height="110" rx="9" fill="#18252d" stroke="#a8e63e" stroke-width="2"/>
+ <text x="125" y="105" fill="#d9f6a0" font-family="Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">EC</text>
+ <g stroke="#a8e63e" stroke-width="3" fill="none"><path d="M70 40V15M100 40V15M130 40V15M160 40V15M70 150v25M100 150v25M130 150v25M160 150v25M52 65H25M52 95H25M52 125H25M198 65h27M198 95h27M198 125h27"/></g>
+ <g fill="#a8e63e"><circle cx="70" cy="15" r="4"/><circle cx="100" cy="15" r="4"/><circle cx="130" cy="15" r="4"/><circle cx="160" cy="15" r="4"/><circle cx="70" cy="175" r="4"/><circle cx="100" cy="175" r="4"/><circle cx="130" cy="175" r="4"/><circle cx="160" cy="175" r="4"/></g>
 </g>
-<g stroke="#a3ff12" fill="none" stroke-width="3" filter="url(#glow)">
- <path d="M0 210H130L160 180H270L300 150H420" opacity=".8"/>
- <path d="M0 445H240L280 405H400L440 445H580" opacity=".75"/>
- <path d="M1600 450H1370L1330 410H1210L1170 450H1030" opacity=".65"/>
+<!-- signal waveform -->
+<g transform="translate(1260 160)" fill="none" stroke="#a8e63e" stroke-width="3" opacity=".9">
+ <path d="M0 100H30L45 100L60 45L78 155L98 70L115 100H145L160 100L178 35L196 165L215 100H250"/>
+ <path d="M0 130H250" stroke="#43515b" stroke-width="1"/>
 </g>
-<g stroke="#00cfff" fill="none" stroke-width="3" opacity=".8">
- <path d="M1600 205H1480L1440 245H1330L1290 205H1190"/>
- <path d="M1600 35H1460L1420 75H1310"/>
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="800" y="166" fill="#eaf0f2" font-size="19" letter-spacing="6" text-anchor="middle">ENGINEERING • TECHNOLOGY • INNOVATION</text>
+ <text x="800" y="248" fill="#f5f7f8" font-size="70" font-weight="700" letter-spacing="2" text-anchor="middle">PRANJAL <tspan fill="#b7f34a">BANGERA</tspan></text>
+ <text x="800" y="300" fill="#c6d0d5" font-size="27" letter-spacing="3.5" text-anchor="middle">ELECTRONICS &amp; COMMUNICATION ENGINEERING</text>
+ <text x="800" y="342" fill="#b7f34a" font-size="22" font-weight="700" letter-spacing="5" text-anchor="middle">EC (ACT)  |  NMAM INSTITUTE OF TECHNOLOGY</text>
+ <path d="M520 370H1080" stroke="#35434c" stroke-width="1.5"/><path d="M690 370H910" stroke="#b7f34a" stroke-width="3"/>
+ <text x="800" y="416" fill="#e2e8eb" font-size="20" letter-spacing="3" text-anchor="middle">EMBEDDED SYSTEMS   •   FPGA   •   EDGE AI   •   PCB DESIGN</text>
 </g>
-<!-- PCB / FPGA motif -->
-<g transform="translate(115 155)" filter="url(#glow)">
- <rect x="0" y="0" width="250" height="170" rx="16" fill="#071a22" stroke="#00cfff" stroke-width="3"/>
- <rect x="48" y="35" width="155" height="100" rx="10" fill="#0b2730" stroke="#a3ff12" stroke-width="3"/>
- <text x="125" y="94" text-anchor="middle" fill="#a3ff12" font-family="Arial,sans-serif" font-size="29" font-weight="bold">FPGA</text>
- <g stroke="#00cfff" stroke-width="5"><path d="M65 -20V0M95 -20V0M125 -20V0M155 -20V0M185 -20V0M65 170v20M95 170v20M125 170v20M155 170v20M185 170v20M-20 45H0M-20 80H0M-20 115H0M250 45h20M250 80h20M250 115h20"/></g>
-</g>
-<!-- Neural network motif -->
-<g transform="translate(1370 250)" stroke="#00cfff" stroke-width="2" fill="none" opacity=".95">
- <path d="M-80 -75L-20 -110L45 -80L85 -20L55 55L-5 90L-65 55L-95 -10Z"/>
- <path d="M-80 -75L45 -80M-80 -75L55 55M-20 -110L-5 90M45 -80L-65 55M85 -20L-95 -10M-95 -10L55 55"/>
- <g fill="#00d5ff" filter="url(#glow)"><circle cx="-80" cy="-75" r="7"/><circle cx="-20" cy="-110" r="7"/><circle cx="45" cy="-80" r="7"/><circle cx="85" cy="-20" r="7"/><circle cx="55" cy="55" r="7"/><circle cx="-5" cy="90" r="7"/><circle cx="-65" cy="55" r="7"/><circle cx="-95" cy="-10" r="7"/></g>
-</g>
-<!-- center content -->
-<g text-anchor="middle" font-family="Arial,Helvetica,sans-serif">
- <text x="800" y="195" fill="#f4f7f8" font-size="66" font-weight="800" letter-spacing="2">PRANJAL <tspan fill="#a3ff12">BANGERA</tspan></text>
- <text x="800" y="250" fill="#b9c8ce" font-size="29" letter-spacing="4">ELECTRONICS &amp; COMMUNICATION ENGINEER</text>
- <path d="M490 278H1110" stroke="#a3ff12" stroke-width="3" filter="url(#glow)"/>
- <text x="800" y="330" fill="#f4f7f8" font-size="24" letter-spacing="8">BUILD  •  INNOVATE  •  EXPLORE</text>
- <text x="800" y="405" fill="#a3ff12" font-size="22" letter-spacing="2">EMBEDDED SYSTEMS  ·  FPGA DESIGN  ·  EDGE AI  ·  PCB DESIGN</text>
-</g>
-<g fill="#a3ff12" opacity=".85"><circle cx="475" cy="278" r="5"/><circle cx="1125" cy="278" r="5"/><circle cx="520" cy="405" r="4"/><circle cx="1080" cy="405" r="4"/></g>
-<path d="M0 500H1600" stroke="#0d3440" stroke-width="2"/>
+<text x="60" y="465" fill="#aab6bc" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">IMAGINE. CREATE. ENGINEER.</text>
+<text x="1540" y="465" fill="#aab6bc" font-family="Arial,sans-serif" font-size="15" letter-spacing="2" text-anchor="end">BUILD  /  INNOVATE  /  EXPLORE</text>
 </svg>
